@@ -9,7 +9,7 @@ npm install @calendoro/sdk
 ```ts
 import { createClient, paginate, ConflictError } from "@calendoro/sdk";
 
-const api = createClient({ baseUrl: "https://api.calendoro.app", token: process.env.CALENDORO_API_KEY });
+const api = createClient({ baseUrl: "https://api.calendoro.com", token: process.env.CALENDORO_API_KEY });
 
 const { data: eventTypes } = await api.listEventTypes();
 const eventTypeId = eventTypes[0].id;

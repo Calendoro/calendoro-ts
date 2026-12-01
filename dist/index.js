@@ -1227,6 +1227,31 @@ var routeTable = {
 		"/v1/availability/troubleshoot",
 		false
 	],
+	"crosslyListOccurrences": [
+		"GET",
+		"/v1/event-types/:id/occurrences",
+		false
+	],
+	"crosslyCancelOccurrence": [
+		"POST",
+		"/v1/event-types/:id/occurrences/:occurrenceId/cancel",
+		true
+	],
+	"crosslyListExternalEvents": [
+		"GET",
+		"/v1/external-events",
+		false
+	],
+	"crosslyPutExternalEvent": [
+		"PUT",
+		"/v1/external-events/:externalId",
+		false
+	],
+	"crosslyDeleteExternalEvent": [
+		"DELETE",
+		"/v1/external-events/:externalId",
+		false
+	],
 	"confirmBooking": [
 		"POST",
 		"/v1/bookings/:id/confirm",
@@ -2010,6 +2035,36 @@ var routeTable = {
 	"developerCreateOAuthApp": [
 		"POST",
 		"/v1/developer/oauth-apps",
+		true
+	],
+	"developerUpdateOAuthApp": [
+		"PATCH",
+		"/v1/developer/oauth-apps/:id",
+		false
+	],
+	"platformCreateTenant": [
+		"POST",
+		"/v1/platform/tenants",
+		true
+	],
+	"platformListTenants": [
+		"GET",
+		"/v1/platform/tenants",
+		false
+	],
+	"platformGetTenant": [
+		"GET",
+		"/v1/platform/tenants/:id",
+		false
+	],
+	"platformIssueTenantTokens": [
+		"POST",
+		"/v1/platform/tenants/:id/tokens",
+		true
+	],
+	"platformClaim": [
+		"POST",
+		"/v1/public/claims/:token",
 		true
 	],
 	"developerDeleteOAuthApp": [
@@ -3332,6 +3387,11 @@ var routeTable = {
 		"/v1/imports",
 		false
 	],
+	"importsCreate": [
+		"POST",
+		"/v1/imports",
+		true
+	],
 	"importsStartApi": [
 		"POST",
 		"/v1/imports/api",
@@ -3345,6 +3405,61 @@ var routeTable = {
 	"importsGet": [
 		"GET",
 		"/v1/imports/:id",
+		false
+	],
+	"importsCommit": [
+		"POST",
+		"/v1/imports/:id/commit",
+		true
+	],
+	"importsRollback": [
+		"POST",
+		"/v1/imports/:id/rollback",
+		true
+	],
+	"linkAliasesCreate": [
+		"POST",
+		"/v1/link-aliases",
+		true
+	],
+	"linkAliasesBulk": [
+		"POST",
+		"/v1/link-aliases/bulk",
+		true
+	],
+	"linkAliasesList": [
+		"GET",
+		"/v1/link-aliases",
+		false
+	],
+	"linkAliasesDelete": [
+		"DELETE",
+		"/v1/link-aliases/:id",
+		false
+	],
+	"linkAliasesResolve": [
+		"GET",
+		"/v1/public/link-aliases/resolve",
+		false
+	],
+	"calendarFeedsList": [
+		"GET",
+		"/v1/calendar-feeds",
+		false
+	],
+	"calendarFeedsCreate": [
+		"POST",
+		"/v1/calendar-feeds",
+		true
+	],
+	"calendarFeedsRotate": [
+		"POST",
+		"/v1/calendar-feeds/:id/rotate",
+		true
+	],
+	"calendarFeedsDelete": [
+		"DELETE",
+		"/v1/calendar-feeds/:id",
 		false
 	],
 	"ideasIssueReceipt": [
@@ -4765,6 +4880,26 @@ var routeTable = {
 	"appsHookSamples": [
 		"GET",
 		"/v1/apps/hooks/samples/:event",
+		false
+	],
+	"appsHookRecent": [
+		"GET",
+		"/v1/apps/hooks/recent/:event",
+		false
+	],
+	"appsSearchBookings": [
+		"GET",
+		"/v1/search/bookings",
+		false
+	],
+	"appsSearchContacts": [
+		"GET",
+		"/v1/search/contacts",
+		false
+	],
+	"appsSearchEventTypes": [
+		"GET",
+		"/v1/search/event-types",
 		false
 	],
 	"appsListTracking": [
